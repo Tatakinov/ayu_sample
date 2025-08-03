@@ -1,0 +1,12 @@
+charset,UTF-8
+type,ghost
+name,AYUSample
+sakura.name,AYU
+kero.name,none
+
+readme.charset,UTF-8
+
+craftman,Tatakinov
+craftmanw,タタキノフ
+
+shiori,aosora.dll

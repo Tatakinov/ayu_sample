@@ -1,0 +1,9 @@
+charset,UTF-8
+
+type,shell
+name,master
+
+craftman,tatakinov
+craftmanw,タタキノフ
+
+ayu,ayu_poc.exe
